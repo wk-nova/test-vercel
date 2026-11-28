@@ -1,4 +1,5 @@
 import { CounterCard } from "@/components/counter-card";
+import { Snowfall } from "@/components/snowfall";
 import { ThemeToggle } from "@/components/theme-toggle";
 
 export default function Home() {
@@ -17,6 +18,7 @@ export default function Home() {
             "radial-gradient(circle, var(--glow-primary) 0%, var(--glow-secondary) 45%, transparent 72%)",
         }}
       />
+      <Snowfall />
 
       {/* Top navigation bar */}
       <header className="relative z-10 mx-auto flex w-full max-w-4xl items-center justify-between px-6 py-6">
